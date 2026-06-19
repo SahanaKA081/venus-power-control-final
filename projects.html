@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View Venus Power Controls portfolio of successfully commissioned electrical projects. Case studies on substations, automated factories, and heavy industrial installations.">
+  <title>Commissioned Projects & Case Studies | Venus Power Controls</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-logo">VENUS<span>POWER</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bolt"></i> VENUS<span>POWER</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Hero Section -->
+  <section class="hero" style="min-height: 45vh; padding-top: 120px;">
+    <img src="images/hero_bg.png" class="hero-bg" alt="Electrical Installations Portfolio">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag" style="background-color: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 4px;">Proven Performance</span>
+        <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Case Studies</h1>
+        <p class="hero-tagline" style="font-size: 1.1rem; margin-bottom: 0;">Explore our completed installations and high-voltage grid integrations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery and Case Studies Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Commissioned Sites</span>
+        <h2 class="section-title">Projects Showcase</h2>
+        <p class="section-desc">Click on any project to view the detailed operational metrics, installation challenges, and final solutions.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filter-buttons">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All Sectors</button>
+        <button class="filter-btn" onclick="filterProjects('industrial', this)">Heavy Industrial</button>
+        <button class="filter-btn" onclick="filterProjects('utilities', this)">Power Utilities</button>
+        <button class="filter-btn" onclick="filterProjects('automation', this)">Plant Automation</button>
+      </div>
+
+      <!-- Grid Wrapper -->
+      <div class="project-grid" id="projects-grid-wrapper">
+        <!-- Project 1 -->
+        <div class="project-card" data-category="utilities" onclick="openCaseStudy('cs-1')">
+          <img src="images/hero_bg.png" alt="33kV Substation Panel">
+          <div class="project-card-overlay">
+            <span>Power Utilities</span>
+            <h4>33kV Substation main Switchgear Grid</h4>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card" data-category="industrial" onclick="openCaseStudy('cs-2')">
+          <img src="images/factory.png" alt="Cement Mill Motor Control Center">
+          <div class="project-card-overlay">
+            <span>Heavy Industrial</span>
+            <h4>Cement Grinding Unit MCC Switchboards</h4>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card" data-category="automation" onclick="openCaseStudy('cs-3')">
+          <img src="images/hero_bg.png" alt="Automobile Manufacturing Power Grid">
+          <div class="project-card-overlay">
+            <span>Plant Automation</span>
+            <h4>Automobile Assembly PLC Console Panel</h4>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card" data-category="industrial" onclick="openCaseStudy('cs-4')">
+          <img src="images/factory.png" alt="Textile Processing Unit Stabilizers">
+          <div class="project-card-overlay">
+            <span>Heavy Industrial</span>
+            <h4>Textile Loom Servo Stabilizer Grid</h4>
+          </div>
+        </div>
+        <!-- Project 5 -->
+        <div class="project-card" data-category="automation" onclick="openCaseStudy('cs-5')">
+          <img src="images/hero_bg.png" alt="Chemical Reactor console">
+          <div class="project-card-overlay">
+            <span>Plant Automation</span>
+            <h4>Chemical Plant PLC-SCADA console desk</h4>
+          </div>
+        </div>
+        <!-- Project 6 -->
+        <div class="project-card" data-category="utilities" onclick="openCaseStudy('cs-6')">
+          <img src="images/factory.png" alt="Solar Farm Grid Substation">
+          <div class="project-card-overlay">
+            <span>Power Utilities</span>
+            <h4>10MW Solar Farm Grid integration panels</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies Details Modals -->
+  <div id="case-study-modal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 700px;">
+      <button class="modal-close-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body" id="case-study-modal-body">
+        <!-- Loaded Dynamically by inline script -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3>VENUS<span>POWER</span></h3>
+        <p>India's leading manufacturers of premium power control equipment. Dedicated to safety, resilience, and industrial grid excellence since 1996.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services & AMC</a></li>
+          <li><a href="projects.html">Featured Projects</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product Range</h4>
+        <ul>
+          <li><a href="products.html">Circuit Breakers</a></li>
+          <li><a href="products.html">Power Transformers</a></li>
+          <li><a href="products.html">Numerical Relays</a></li>
+          <li><a href="products.html">Power Contactors</a></li>
+          <li><a href="products.html">Voltage Stabilizers</a></li>
+          <li><a href="products.html">Frequency Drives (VFD)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h4>Contact HQ</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 79 2583 9696</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@venuspowercontrols.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Venus Power Controls. All Rights Reserved. Built to Control. Designed to Last.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="#" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://wa.me/919825012345" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- Project Specific Filtering Script -->
+  <script>
+    function filterProjects(category, btn) {
+      // Toggle active button style
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const cards = document.querySelectorAll('.project-card');
+      cards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        if (category === 'all' || cardCategory === category) {
+          card.style.display = 'block';
+          gsap.fromTo(card, { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.4 });
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    const CASE_STUDIES = {
+      'cs-1': {
+        title: "33kV Substation main Switchgear Grid",
+        sector: "Power Utilities",
+        client: "Rajasthan Renewable Energy Council",
+        location: "Jaisalmer, Rajasthan",
+        specs: "33kV Vacuum Breaker, 1600A busbar, Outdoor IP55 panel",
+        challenge: "The substation was subjected to desert wind storms, ambient heat peaking at 50°C, and heavy sand penetration.",
+        solution: "Engineered a double-walled outdoor switchgear cabinet with dust-proof gaskets, forced exhaust venting, and micro-relay logic to adjust breaker curves for thermal spikes.",
+        outcome: "Maintained 99.99% grid uptime over 18 months. Prevented sand accumulation inside the busbar contact regions."
+      },
+      'cs-2': {
+        title: "Cement Grinding Unit MCC Switchboards",
+        sector: "Heavy Industrial",
+        client: "UltraTech Cement",
+        location: "Kurnool, Andhra Pradesh",
+        specs: "415V Intelligent Motor Control Center, 4000A copper busbar",
+        challenge: "Continuous heavy mechanical loads and high particulate cement dust. Frequent motor restarts caused massive voltage sags.",
+        solution: "Installed custom MCC panels with thick silver-plated copper busbars, high-end power contactors, and numerical motor protection relays with soft-starter interfaces.",
+        outcome: "Reduced motor startup current spikes by 35% and completely blocked dust entries using IP54 enclosures."
+      },
+      'cs-3': {
+        title: "Automobile Assembly PLC Console Panel",
+        sector: "Plant Automation",
+        client: "Tata Motors Manufacturing",
+        location: "Chakan, Pune",
+        specs: "PLC-SCADA distribution panel with safety relays, 2500A incoming breaker",
+        challenge: "Integrating 100+ robotic welding units into a single synchronized shutoff system to meet global manufacturing safety rules.",
+        solution: "Engineered an intelligent PLC marshalling console with dual redundancy power supplies, numerical relays, and Ethernet interfaces to report load trends to the SCADA system.",
+        outcome: "Robotic line synchronization was completed in under 4 weeks. Emergency shutoff response is under 12 milliseconds."
+      },
+      'cs-4': {
+        title: "Textile Loom Servo Stabilizer Grid",
+        sector: "Heavy Industrial",
+        client: "Reliance Industries Textile Div",
+        location: "Surat, Gujarat",
+        specs: "1500 kVA Servo Stabilizer, Oil Cooled, Input 340-460V",
+        challenge: "Textile looms experienced frequent warp breakages due to rapid, microsecond phase voltage sags from the municipal grid.",
+        solution: "Deployed a heavy-duty servo voltage stabilizer running digital signal processing correction systems to normalize phase values within 10 milliseconds.",
+        outcome: "Yarn breakages dropped by 45%, raising weaving throughput by 8% overall."
+      },
+      'cs-5': {
+        title: "Chemical Plant PLC-SCADA console desk",
+        sector: "Plant Automation",
+        client: "Aarti Industries",
+        location: "Dahej, Gujarat",
+        specs: "Explosion-proof purging consoles, remote logic panels",
+        challenge: "Flammable solvent vapors demanded completely flameproof panels to prevent electrostatic sparks from triggering ignition.",
+        solution: "Fabricated an air-purged pressurized cabinet (Type X purging) with stainless steel construction, chemical-resistant wiring, and low-energy auxiliary circuits.",
+        outcome: "Acquired explosive-atmosphere zone safety certification, successfully operating in a high-hazard solvent distillation reactor room."
+      },
+      'cs-6': {
+        title: "10MW Solar Farm Grid integration panels",
+        sector: "Power Utilities",
+        client: "Renew Power Solar Substation",
+        location: "Rewa, Madhya Pradesh",
+        specs: "11kV Grid Incomer panels with reverse power relay safety grids",
+        challenge: "Rapid fluctuations in solar generation due to cloud cover caused grid reverse-power surges, threatening transformer health.",
+        solution: "Provided grid incomer panels equipped with numerical protective relays configured with directional power and voltage-frequency rate controls.",
+        outcome: "Safe grid sync. The panels trigger alarm overrides when cloud cover cuts output by 70% in under 10 seconds."
+      }
+    };
+
+    function openCaseStudy(id) {
+      const study = CASE_STUDIES[id];
+      if (!study) return;
+
+      const modal = document.getElementById("case-study-modal");
+      const body = document.getElementById("case-study-modal-body");
+
+      if (!modal || !body) return;
+
+      body.innerHTML = `
+        <span class="section-tag" style="margin-bottom: 8px;">${study.sector}</span>
+        <h2 style="font-size: 1.8rem; margin-bottom: 6px; font-family: 'Outfit';">${study.title}</h2>
+        <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 24px;"><strong>Client:</strong> ${study.client} | <strong>Location:</strong> ${study.location}</p>
+        
+        <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 16px; border-radius: 6px; margin-bottom: 20px; font-size: 0.9rem;">
+          <strong>Technical Specs:</strong> ${study.specs}
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <h4 style="font-family: 'Outfit'; margin-bottom: 6px;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--accent);"></i> The Challenge</h4>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">${study.challenge}</p>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <h4 style="font-family: 'Outfit'; margin-bottom: 6px;"><i class="fa-solid fa-gears" style="color: var(--primary);"></i> Our Solution</h4>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">${study.solution}</p>
+        </div>
+
+        <div style="margin-bottom: 30px;">
+          <h4 style="font-family: 'Outfit'; margin-bottom: 6px;"><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> The Outcome</h4>
+          <p style="color: var(--text-secondary); font-size: 0.925rem;">${study.outcome}</p>
+        </div>
+
+        <button class="btn btn-secondary" onclick="closeModal()" style="width: 100%; justify-content: center;">Close Case Study</button>
+      `;
+
+      modal.classList.add("active");
+      document.body.style.overflow = "hidden";
+    }
+  </script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

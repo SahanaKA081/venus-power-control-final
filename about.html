@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Venus Power Controls, India's leading power equipment manufacturer since 1996. Our history, vision, mission, core values, ISO quality certifications, and leadership team.">
+  <title>About Us | Venus Power Controls</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-logo">VENUS<span>POWER</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bolt"></i> VENUS<span>POWER</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Hero Section -->
+  <section class="hero" style="min-height: 45vh; padding-top: 120px;">
+    <img src="images/factory.png" class="hero-bg" alt="Venus Power Controls Plant">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag" style="background-color: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 4px;">Since 1996</span>
+        <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Corporate Journey</h1>
+        <p class="hero-tagline" style="font-size: 1.1rem; margin-bottom: 0;">Learn about our heritage, infrastructure, and engineering principles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <span class="section-tag">Our History</span>
+          <h2 class="section-title">Three Decades of Manufacturing Integrity</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            Founded in 1996 under the motto of supplying robust power regulators to the expanding textiles and chemicals sector in Western India, Venus Power Controls has grown into a major manufacturer of power control equipment.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            Our expansion has been driven by a simple engineering principle: build products that never fail under stress. Every cabinet, contactor, and transformer is manufactured with premium-grade raw materials and safety margins, preventing outages that disrupt business operations.
+          </p>
+        </div>
+        <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 40px; border-radius: 12px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: 'Outfit'; margin-bottom: 20px; font-size: 1.5rem; color: var(--primary);">Key Milestones</h3>
+          <ul style="display: flex; flex-direction: column; gap: 16px;">
+            <li style="display: flex; gap: 12px; align-items: flex-start;">
+              <i class="fa-solid fa-trophy" style="color: var(--accent); margin-top: 4px;"></i>
+              <div>
+                <strong>National Reach</strong>
+                <p style="font-size: 0.85rem; color: var(--text-secondary);">Supplying to all major states in India and exporting to neighboring countries.</p>
+              </div>
+            </li>
+            <li style="display: flex; gap: 12px; align-items: flex-start;">
+              <i class="fa-solid fa-shield-halved" style="color: var(--primary); margin-top: 4px;"></i>
+              <div>
+                <strong>CPRI Type Testing</strong>
+                <p style="font-size: 0.85rem; color: var(--text-secondary);">Full certification of short-circuit, ingress protection, and thermal limits.</p>
+              </div>
+            </li>
+            <li style="display: flex; gap: 12px; align-items: flex-start;">
+              <i class="fa-solid fa-industry" style="style=color: var(--primary); margin-top: 4px;"></i>
+              <div>
+                <strong>Advanced Plant Unit</strong>
+                <p style="font-size: 0.85rem; color: var(--text-secondary);">Operating CNC tooling, powder painting line, and modern testing lab under one roof.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Corporate Timeline</span>
+        <h2 class="section-title">Timeline of Innovation</h2>
+        <p class="section-desc">Trace the evolution of our product range and manufacturing capacity over the years.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">1996</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">The Spark</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Started operations in Ahmedabad with a core team of 5 engineers, manufacturing manual regulators and stabilizers.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">2004</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Product Expansion</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Launched air circuit breakers and high-end power contactors. Expanded warehouse footprint to 15,000 sq ft.</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">2012</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">CPRI Type Approvals</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Acquired official type-testing validations from CPRI for 50kA fault limits, securing large utility tenders.</p>
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">2020</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Smart VFDs & R&D Center</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Introduced high-capacity VFDs and numerical relays. Built a designated R&D lab for smart grid integrations.</p>
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="timeline-year">2026</div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Modern Automated Era</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">Supplying custom distribution setups to heavy infrastructure projects across India and expanding export markets.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision, Mission & Values -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="grid-3">
+        <!-- Vision -->
+        <div class="feature-card text-center" style="background-color: var(--bg-secondary);">
+          <div class="card-icon" style="color: var(--accent);"><i class="fa-solid fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p style="font-size: 0.95rem;">To become a global benchmark in power control technology, empowering heavy industries with ultra-safe, energy-efficient electrical switchgears.</p>
+        </div>
+        <!-- Mission -->
+        <div class="feature-card text-center" style="background-color: var(--bg-secondary);">
+          <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Our Mission</h3>
+          <p style="font-size: 0.95rem;">We deliver high-end, custom-engineered power panels and regulators through precision craftsmanship, strict quality protocols, and exceptional support.</p>
+        </div>
+        <!-- Values -->
+        <div class="feature-card text-center" style="background-color: var(--bg-secondary);">
+          <div class="card-icon" style="color: var(--accent);"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3>Core Values</h3>
+          <p style="font-size: 0.95rem;">Uncompromising safety, customer-first customization, technological excellence, and transparency in compliance certifications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infrastructure Section -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="grid-2" style="align-items: center; gap: 60px;">
+        <div style="order: 2;">
+          <span class="section-tag">Our Facilities</span>
+          <h2 class="section-title">Production Infrastructure</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            Our state-of-the-art manufacturing plant in Ahmedabad, Gujarat covers over 50,000 square feet of dust-controlled production space. It is split into specialized divisions for metal fabrication, wiring assembly, and quality check testing.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            By maintaining all capabilities inside our own facilities, we ensure complete control over design integrity, metal structural coating thickness, copper purity levels, and software testing parameters.
+          </p>
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 30px;">
+            <div>
+              <h4 style="font-family: 'Outfit'; color: var(--primary); font-size: 1.25rem;">50k+ Sq. Ft.</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">Production capacity</p>
+            </div>
+            <div>
+              <h4 style="font-family: 'Outfit'; color: var(--primary); font-size: 1.25rem;">CNC Press Lines</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary);">Precision sheet fabrication</p>
+            </div>
+          </div>
+        </div>
+        <div style="order: 1;">
+          <img src="images/factory.png" alt="Venus Manufacturing Infrastructure" style="border-radius: var(--border-radius); box-shadow: var(--shadow-lg); width: 100%;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Assurance & Certifications -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Quality Framework</span>
+        <h2 class="section-title">Certifications & Quality Assurance</h2>
+        <p class="section-desc">We follow international safety benchmarks to ensure our products operate reliably for decades.</p>
+      </div>
+
+      <div class="grid-4 text-center">
+        <div style="border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; background-color: var(--bg-secondary);">
+          <i class="fa-solid fa-award" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 16px;"></i>
+          <h4 style="font-family: 'Outfit';">ISO 9001:2015</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Quality Management Protocol</p>
+        </div>
+        <div style="border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; background-color: var(--bg-secondary);">
+          <i class="fa-solid fa-award" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 16px;"></i>
+          <h4 style="font-family: 'Outfit';">ISO 14001:2015</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Environmental Stewardship</p>
+        </div>
+        <div style="border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; background-color: var(--bg-secondary);">
+          <i class="fa-solid fa-award" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 16px;"></i>
+          <h4 style="font-family: 'Outfit';">CPRI Type Tested</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">Short Circuit & Temperature Tested</p>
+        </div>
+        <div style="border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; background-color: var(--bg-secondary);">
+          <i class="fa-solid fa-award" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 16px;"></i>
+          <h4 style="font-family: 'Outfit';">CE Standard</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 8px;">European Electrical Safety Conformity</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">The Experts</span>
+        <h2 class="section-title">Our Leadership Team</h2>
+        <p class="section-desc">Meet the visionary industrial veterans guiding Venus Power Controls' technological breakthroughs.</p>
+      </div>
+
+      <div class="grid-4">
+        <!-- Leader 1 -->
+        <div class="product-card">
+          <div class="product-img-wrapper" style="padding-bottom: 100%;">
+            <img src="images/hero_bg.png" alt="Mr. Suresh Patel, CEO">
+          </div>
+          <div class="product-card-body text-center">
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Mr. Suresh Patel</h3>
+            <p style="color: var(--accent); font-size: 0.8rem; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;">Founder & CEO</p>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">30+ years in power industry. Former systems specialist at heavy power utilities.</p>
+          </div>
+        </div>
+        <!-- Leader 2 -->
+        <div class="product-card">
+          <div class="product-img-wrapper" style="padding-bottom: 100%;">
+            <img src="images/hero_bg.png" alt="Dr. Amit Sharma, CTO">
+          </div>
+          <div class="product-card-body text-center">
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Dr. Amit Sharma</h3>
+            <p style="color: var(--accent); font-size: 0.8rem; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;">Chief Technical Officer</p>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">PhD in Power Electronics. Drives R&D integrations for numerical protective relays.</p>
+          </div>
+        </div>
+        <!-- Leader 3 -->
+        <div class="product-card">
+          <div class="product-img-wrapper" style="padding-bottom: 100%;">
+            <img src="images/hero_bg.png" alt="Mrs. Meera Deshmukh, Head QA">
+          </div>
+          <div class="product-card-body text-center">
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Mrs. Meera Deshmukh</h3>
+            <p style="color: var(--accent); font-size: 0.8rem; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;">Director - Quality Control</p>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Specialist in electrical insulation standards and ISO audit processes.</p>
+          </div>
+        </div>
+        <!-- Leader 4 -->
+        <div class="product-card">
+          <div class="product-img-wrapper" style="padding-bottom: 100%;">
+            <img src="images/hero_bg.png" alt="Mr. K. R. Nair, VP Sales">
+          </div>
+          <div class="product-card-body text-center">
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Mr. K. R. Nair</h3>
+            <p style="color: var(--accent); font-size: 0.8rem; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;">VP - Industrial Projects</p>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Manages corporate sales, client site layout design, and grid utility negotiations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3>VENUS<span>POWER</span></h3>
+        <p>India's leading manufacturers of premium power control equipment. Dedicated to safety, resilience, and industrial grid excellence since 1996.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services & AMC</a></li>
+          <li><a href="projects.html">Featured Projects</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product Range</h4>
+        <ul>
+          <li><a href="products.html">Circuit Breakers</a></li>
+          <li><a href="products.html">Power Transformers</a></li>
+          <li><a href="products.html">Numerical Relays</a></li>
+          <li><a href="products.html">Power Contactors</a></li>
+          <li><a href="products.html">Voltage Stabilizers</a></li>
+          <li><a href="products.html">Frequency Drives (VFD)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h4>Contact HQ</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 79 2583 9696</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@venuspowercontrols.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Venus Power Controls. All Rights Reserved. Built to Control. Designed to Last.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="#" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://wa.me/919825012345" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

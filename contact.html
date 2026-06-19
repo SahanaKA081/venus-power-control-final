@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Venus Power Controls. Offices, plant locations, and business hours. Submit our form for quotes, service bookings, or general power engineering support.">
+  <title>Contact Us | Venus Power Controls</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Leaflet Map CSS/JS CDNs (Open source maps, no API key required) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-logo">VENUS<span>POWER</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bolt"></i> VENUS<span>POWER</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Hero Section -->
+  <section class="hero" style="min-height: 45vh; padding-top: 120px;">
+    <img src="images/hero_bg.png" class="hero-bg" alt="Contact Venus Power Controls">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag" style="background-color: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 4px;">Get Connected</span>
+        <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Contact Our Team</h1>
+        <p class="hero-tagline" style="font-size: 1.1rem; margin-bottom: 0;">Find our office locations, business hours, and submit detailed quotes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Info Cards & Form -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="grid-2" style="gap: 50px;">
+        <!-- Left Column: Info & Map -->
+        <div>
+          <span class="section-tag">Reach Us</span>
+          <h2 class="section-title" style="margin-bottom: 30px;">Offices & Manufacturing Units</h2>
+          
+          <div style="display: flex; flex-direction: column; gap: 30px; margin-bottom: 40px;">
+            <!-- Address HQ -->
+            <div style="display: flex; gap: 20px; align-items: flex-start;">
+              <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--primary-glow); color: var(--primary); display: flex; justify-content: center; align-items: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h3 style="font-family: 'Outfit'; font-size: 1.2rem; margin-bottom: 6px;">Headquarters & Factory Unit-1</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem;">Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</p>
+              </div>
+            </div>
+            <!-- Address Factory 2 -->
+            <div style="display: flex; gap: 20px; align-items: flex-start;">
+              <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--primary-glow); color: var(--primary); display: flex; justify-content: center; align-items: center; font-size: 1.25rem; flex-shrink: 0;">
+                <i class="fa-solid fa-industry"></i>
+              </div>
+              <div>
+                <h3 style="font-family: 'Outfit'; font-size: 1.2rem; margin-bottom: 6px;">Manufacturing Plant Unit-2</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem;">Plot No. 89, GIDC Industrial Estate, Sanand, Ahmedabad, Gujarat - 382110</p>
+              </div>
+            </div>
+            <!-- Phones & Email -->
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <i class="fa-solid fa-phone" style="color: var(--primary); font-size: 1.2rem; margin-top: 4px;"></i>
+                <div>
+                  <h4 style="font-family: 'Outfit'; font-size: 0.95rem;">Phone Numbers</h4>
+                  <p style="font-size: 0.85rem; color: var(--text-secondary);">+91 79 2583 9696<br>+91 98250 12345</p>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; align-items: flex-start;">
+                <i class="fa-solid fa-envelope" style="color: var(--primary); font-size: 1.2rem; margin-top: 4px;"></i>
+                <div>
+                  <h4 style="font-family: 'Outfit'; font-size: 0.95rem;">Emails</h4>
+                  <p style="font-size: 0.85rem; color: var(--text-secondary);">info@venuspowercontrols.com<br>sales@venuspowercontrols.com</p>
+                </div>
+              </div>
+            </div>
+            <!-- Business Hours -->
+            <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 20px; border-radius: 8px;">
+              <h4 style="font-family: 'Outfit'; margin-bottom: 10px;"><i class="fa-solid fa-clock" style="color: var(--accent);"></i> Business Hours</h4>
+              <ul style="font-size: 0.875rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; justify-content: space-between;"><span>Monday - Saturday:</span> <strong>09:00 AM - 06:00 PM</strong></li>
+                <li style="display: flex; justify-content: space-between;"><span>Sunday:</span> <span style="color: var(--error); font-weight: 600;">Closed (Operations Support Only)</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Leaflet Map Container -->
+          <div id="map" style="height: 300px; width: 100%; border-radius: var(--border-radius); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); z-index: 10;"></div>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div>
+          <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+            <h3 style="font-family: 'Outfit'; margin-bottom: 8px; font-size: 1.75rem;">Send a Message</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 30px;">Fill out the form below and our response engineer will reach out under 24 hours.</p>
+            
+            <form id="contact-form">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Full Name *</label>
+                <input type="text" id="contact-name" class="form-control" required placeholder="Your full name">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email Address *</label>
+                <input type="email" id="contact-email" class="form-control" required placeholder="name@company.com">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-phone">Phone Number *</label>
+                <input type="tel" id="contact-phone" class="form-control" required placeholder="+91 XXXXX XXXXX">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-subject">Inquiry Department *</label>
+                <select id="contact-subject" class="form-control" required style="-webkit-appearance: listbox;">
+                  <option value="">Select department...</option>
+                  <option value="sales">Sales & Product Pricing</option>
+                  <option value="service">Technical Support & AMC</option>
+                  <option value="careers">HR & Careers</option>
+                  <option value="general">General Corporate Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Inquiry Notes / Site Details *</label>
+                <textarea id="contact-message" class="form-control" required placeholder="Please describe what panels or services you are looking for..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-accent" style="width: 100%; justify-content: center;">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3>VENUS<span>POWER</span></h3>
+        <p>India's leading manufacturers of premium power control equipment. Dedicated to safety, resilience, and industrial grid excellence since 1996.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services & AMC</a></li>
+          <li><a href="projects.html">Featured Projects</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product Range</h4>
+        <ul>
+          <li><a href="products.html">Circuit Breakers</a></li>
+          <li><a href="products.html">Power Transformers</a></li>
+          <li><a href="products.html">Numerical Relays</a></li>
+          <li><a href="products.html">Power Contactors</a></li>
+          <li><a href="products.html">Voltage Stabilizers</a></li>
+          <li><a href="products.html">Frequency Drives (VFD)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h4>Contact HQ</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 79 2583 9696</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@venuspowercontrols.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Venus Power Controls. All Rights Reserved. Built to Control. Designed to Last.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="#" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://wa.me/919825012345" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- Leaflet Map Initialization Script -->
+  <script>
+    // Initialize leaflet map at Ahmedabad HQ coordinates
+    const map = L.map('map', {
+      scrollWheelZoom: false // disable zoom scroll to avoid hijacking lenis
+    }).setView([22.9902, 72.6842], 13);
+
+    // Load OpenStreetMap tiles
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    // Custom Blue Marker
+    L.marker([22.9902, 72.6842]).addTo(map)
+      .bindPopup('<strong>Venus Power Controls HQ</strong><br>Plot No. 42, Sector 5, Industrial Area')
+      .openPopup();
+  </script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

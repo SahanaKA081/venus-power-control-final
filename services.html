@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Venus Power Controls electrical support and services. Installation, testing, commissioning, custom fabrication, and annual maintenance contracts (AMC).">
+  <title>Engineering Services & AMC | Venus Power Controls</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-logo">VENUS<span>POWER</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bolt"></i> VENUS<span>POWER</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Hero Section -->
+  <section class="hero" style="min-height: 45vh; padding-top: 120px;">
+    <img src="images/factory.png" class="hero-bg" alt="Electrical Panel Support Services">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag" style="background-color: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 4px;">Lifecycle Support</span>
+        <h1 class="hero-title" style="font-size: clamp(2.5rem, 5vw, 4rem);">Engineering Services</h1>
+        <p class="hero-tagline" style="font-size: 1.1rem; margin-bottom: 0;">Installation, Commissioning, Calibration, Maintenance, and AMC Support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Capabilities</span>
+        <h2 class="section-title">Support for Industrial Grids</h2>
+        <p class="section-desc">We don't just build panels—we ensure their complete integration, testing, and continuous operation.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Service 1 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Installation & Assembly</h3>
+          <p>Complete structural anchoring, copper busbar linking, cable gland termination, and physical alignment handled by experienced field supervisors.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-plug-circle-check"></i></div>
+          <h3>Commissioning & Start-up</h3>
+          <p>Dielectric resistance screening, breaker timing profiling, secondary injections, and inter-panel safety lock audits prior to main system power-up.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3>Preventive Maintenance</h3>
+          <p>Infrared thermography scans to find high-resistance connection hot spots, mechanical lubrication of breakers, and cabinet vacuuming.</p>
+        </div>
+        <!-- Service 4 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+          <h3>Custom Manufacturing</h3>
+          <p>Specialized fabrication of enclosures, non-standard sizing layouts, and unique multi-panel integration setups built to exact site prints.</p>
+        </div>
+        <!-- Service 5 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Testing & Calibration</h3>
+          <p>Relay program flash calibration, current transformer accuracy verification, switchgear operation speed timing, and safety ground circuit tests.</p>
+        </div>
+        <!-- Service 6 -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3>AMC Contracts</h3>
+          <p>Comprehensive and non-comprehensive contracts containing routine physical checkups, emergency troubleshooting, and direct component replacements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Lifecycle / Process Flow -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Deployment Process</span>
+        <h2 class="section-title">The Deployment Path</h2>
+        <p class="section-desc">We follow a strict, structured protocol to transition from initial blueprints to safe, continuous site operations.</p>
+      </div>
+
+      <div class="process-grid">
+        <!-- Step 1 -->
+        <div class="process-item">
+          <div class="process-icon-box"><i class="fa-solid fa-binoculars"></i></div>
+          <div class="process-step">Step 01</div>
+          <h4>Site Survey</h4>
+          <p style="color: var(--text-secondary);">We analyze electrical loads, space restrictions, and thermal conditions on site.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="process-item">
+          <div class="process-icon-box"><i class="fa-solid fa-compass-drafting"></i></div>
+          <div class="process-step">Step 02</div>
+          <h4>System Design</h4>
+          <p style="color: var(--text-secondary);">We create custom SLDs, mechanical designs, and wiring schematics for approvals.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="process-item">
+          <div class="process-icon-box"><i class="fa-solid fa-truck-ramp-box"></i></div>
+          <div class="process-step">Step 03</div>
+          <h4>Deployment</h4>
+          <p style="color: var(--text-secondary);">We handle logistics, physical switchgear placement, and terminal wiring connections.</p>
+        </div>
+        <!-- Step 4 -->
+        <div class="process-item">
+          <div class="process-icon-box"><i class="fa-solid fa-vial-circle-check"></i></div>
+          <div class="process-step">Step 04</div>
+          <h4>Testing & QA</h4>
+          <p style="color: var(--text-secondary);">We conduct secondary insulation, breaker speed, and safety path verification.</p>
+        </div>
+        <!-- Step 5 -->
+        <div class="process-item">
+          <div class="process-icon-box"><i class="fa-solid fa-handshake"></i></div>
+          <div class="process-step">Step 05</div>
+          <h4>AMC Support</h4>
+          <p style="color: var(--text-secondary);">We provide routine site health checks and 24/7 emergency dispatch support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMC Packages Table -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">AMC Packages</span>
+        <h2 class="section-title">Annual Maintenance Packages</h2>
+        <p class="section-desc">Choose a maintenance tier to secure your production lines against downtime.</p>
+      </div>
+
+      <div style="overflow-x: auto; background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--border-radius); padding: 10px;">
+        <table class="compare-table" style="background-color: var(--bg-primary);">
+          <thead>
+            <tr>
+              <th>Features Included</th>
+              <th>Basic Audit</th>
+              <th>Standard Protection</th>
+              <th>Comprehensive Failsafe</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Routine Physical Inspections</strong></td>
+              <td>1 visit / year</td>
+              <td>4 visits / year</td>
+              <td>Monthly visits + checks</td>
+            </tr>
+            <tr>
+              <td><strong>Infrared Thermography Scan</strong></td>
+              <td><i class="fa-solid fa-circle-xmark" style="color: var(--error);"></i></td>
+              <td><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> (Annual)</td>
+              <td><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> (Every 6 months)</td>
+            </tr>
+            <tr>
+              <td><strong>Contact Resistance Profiling</strong></td>
+              <td><i class="fa-solid fa-circle-xmark" style="color: var(--error);"></i></td>
+              <td><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> (Annual)</td>
+              <td><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> (Every Visit)</td>
+            </tr>
+            <tr>
+              <td><strong>Emergency Breakdown Response</strong></td>
+              <td>Within 48 hours</td>
+              <td>Within 12 hours</td>
+              <td>Guaranteed under 6 hours</td>
+            </tr>
+            <tr>
+              <td><strong>Spare Components Cost</strong></td>
+              <td>Paid separately</td>
+              <td>15% discount</td>
+              <td>Fully covered *</td>
+            </tr>
+            <tr>
+              <td><strong>SCADA Software Calibration</strong></td>
+              <td><i class="fa-solid fa-circle-xmark" style="color: var(--error);"></i></td>
+              <td><i class="fa-solid fa-circle-xmark" style="color: var(--error);"></i></td>
+              <td><i class="fa-solid fa-circle-check" style="color: var(--success);"></i> (Full updates)</td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><a href="#service-booking" class="btn btn-secondary" style="padding: 6px 16px; font-size: 0.75rem;">Select Tier</a></td>
+              <td><a href="#service-booking" class="btn btn-primary" style="padding: 6px 16px; font-size: 0.75rem;">Select Tier</a></td>
+              <td><a href="#service-booking" class="btn btn-accent" style="padding: 6px 16px; font-size: 0.75rem;">Select Tier</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Request Form -->
+  <section class="section-padding product-grid-section reveal-fade-up" id="service-booking">
+    <div class="container" style="max-width: 650px;">
+      <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-md);">
+        <h3 style="font-family: 'Outfit'; margin-bottom: 8px; font-size: 1.75rem; text-align: center;">Book a Service / AMC</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 30px; text-align: center;">
+          Submit your site requirements and our project coordinator will call you back.
+        </p>
+
+        <form id="service-request-form">
+          <div class="form-group">
+            <label class="form-label" for="service-type">Required Service *</label>
+            <select id="service-type" class="form-control" required style="-webkit-appearance: listbox;">
+              <option value="">Select service category...</option>
+              <option value="installation">Installation & Assembly</option>
+              <option value="testing">Testing & Commissioning</option>
+              <option value="maintenance">Preventive Maintenance Audit</option>
+              <option value="amc-comprehensive">Comprehensive AMC Package</option>
+              <option value="amc-standard">Standard AMC Package</option>
+              <option value="custom-manufacturing">Custom Panel Fabrication</option>
+            </select>
+          </div>
+          <div class="grid-2" style="gap: 20px;">
+            <div class="form-group">
+              <label class="form-label" for="service-name">Contact Person *</label>
+              <input type="text" id="service-name" class="form-control" required placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="service-phone">Phone Number *</label>
+              <input type="tel" id="service-phone" class="form-control" required placeholder="+91 XXXXX XXXXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="service-email">Business Email *</label>
+            <input type="email" id="service-email" class="form-control" required placeholder="corporate@company.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="service-location">Site Address / Location</label>
+            <input type="text" id="service-location" class="form-control" placeholder="e.g. Pune, Maharashtra Unit-2">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="service-notes">Provide site specs (load size, equipment models, urgency)</label>
+            <textarea id="service-notes" class="form-control" placeholder="e.g. Transformer capacity is 5 MVA, need urgent contact scanning..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent" style="width: 100%; justify-content: center;">Submit Service Request <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3>VENUS<span>POWER</span></h3>
+        <p>India's leading manufacturers of premium power control equipment. Dedicated to safety, resilience, and industrial grid excellence since 1996.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="services.html">Services & AMC</a></li>
+          <li><a href="projects.html">Featured Projects</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product Range</h4>
+        <ul>
+          <li><a href="products.html">Circuit Breakers</a></li>
+          <li><a href="products.html">Power Transformers</a></li>
+          <li><a href="products.html">Numerical Relays</a></li>
+          <li><a href="products.html">Power Contactors</a></li>
+          <li><a href="products.html">Voltage Stabilizers</a></li>
+          <li><a href="products.html">Frequency Drives (VFD)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h4>Contact HQ</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 79 2583 9696</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@venuspowercontrols.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Venus Power Controls. All Rights Reserved. Built to Control. Designed to Last.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="#" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://wa.me/919825012345" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

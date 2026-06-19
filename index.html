@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Venus Power Controls - India's leading manufacturers of premium power control equipment since 1996. Specialized in circuit breakers, transformers, regulators, VFDs, and custom electrical switchgears. Built to control. Designed to last.">
+  <title>Venus Power Controls | Built to Control. Designed to Last.</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Lenis & GSAP CDNs -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="preloader-logo">VENUS<span>POWER</span></div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-bolt"></i> VENUS<span>POWER</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem; display: none; display: md:inline-flex;">Get Quote</a>
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/hero_bg.png" class="hero-bg" alt="Industrial Power Substation">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles">
+      <div class="hero-particle" style="width: 80px; height: 80px; top: 15%; left: 10%; animation-duration: 25s;"></div>
+      <div class="hero-particle" style="width: 120px; height: 120px; top: 50%; right: 15%; animation-duration: 35s;"></div>
+      <div class="hero-particle" style="width: 60px; height: 60px; bottom: 20%; left: 40%; animation-duration: 20s;"></div>
+    </div>
+    
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag" style="color: var(--white); background: var(--primary); padding: 4px 12px; border-radius: 4px;">Est. Since 1996</span>
+        <h1 class="hero-title">VENUS POWER CONTROLS</h1>
+        <p class="hero-tagline">BUILT TO CONTROL. DESIGNED TO LAST.</p>
+        <p class="hero-subtitle">India's Leading Manufacturers of Premium Power Control Equipment. Powering Heavy Industries, Substations, and Manufacturing Grids Nationwide.</p>
+        <div class="hero-btns">
+          <a href="products.html" class="btn btn-accent">Explore Products <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-secondary" style="color: var(--white); border-color: rgba(255,255,255,0.3);">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Smooth Wave Transition Overlay -->
+    <div class="hero-wave-overlay">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" style="display: block; width: 100%; height: auto; fill: var(--bg-primary);">
+        <path d="M0,32L120,42.7C240,53,480,75,720,74.7C960,75,1200,53,1320,42.7L1440,32L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Company Overview Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <span class="section-tag">Overview</span>
+          <h2 class="section-title">Pioneering Power Engineering Excellence</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            For three decades, Venus Power Controls has stood as a hallmark of safety, durability, and innovation in the power control manufacturing sector. Based in India, we design, test, and distribute top-tier switchgears, regulators, and distribution panels engineered to sustain high industrial demands.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 30px;">
+            Every single component we build complies strictly with global standards (IEC, CE, CPRI), ensuring your heavy machinery, commercial infrastructure, or power utility substations receive consistent, uninterrupted electrical loads.
+          </p>
+          <a href="about.html" class="btn btn-secondary">Our Complete Story <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+        <div style="position: relative;">
+          <img src="images/factory.png" alt="Venus Power Controls Manufacturing Plant" style="border-radius: var(--border-radius); box-shadow: var(--shadow-lg); width: 100%;">
+          <div style="position: absolute; bottom: -20px; left: -20px; background-color: var(--primary); color: var(--white); padding: 20px 30px; border-radius: 8px; box-shadow: var(--shadow-md); z-index: 2;">
+            <h3 style="font-size: 2.2rem; font-family: 'Outfit'; color: var(--white);">30+</h3>
+            <p style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: #CBD5E1;">Years of Industry Trust</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counters Section -->
+  <section class="stats-section section-padding text-center">
+    <div class="container grid-4">
+      <div class="stat-item">
+        <div class="stat-number counter-value" data-target="1996">1996</div>
+        <div class="stat-label">Established</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number counter-value" data-target="500" data-suffix="+">500+</div>
+        <div class="stat-label">Industrial Clients</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number counter-value" data-target="10" data-suffix="M+">10M+</div>
+        <div class="stat-label">VA System Capacity</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number counter-value" data-target="100" data-suffix="+">100+</div>
+        <div class="stat-label">Engineering Experts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories Section -->
+  <section class="section-padding product-grid-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Solutions Portfolio</span>
+        <h2 class="section-title">Our Specialized Equipment Range</h2>
+        <p class="section-desc">Explore our top-tier manufacturing line constructed to deliver precision power regulation and short-circuit defense.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- CB Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+          <h3>Circuit Breakers</h3>
+          <p>Heavy duty air and vacuum breakers designed to disrupt electrical fault paths instantly, safeguarding downstream assets.</p>
+          <a href="products.html?cat=circuit-breakers" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+        <!-- Transformers Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-house-signal"></i></div>
+          <h3>Transformers</h3>
+          <p>Low-loss distribution and power transformers built to scale voltage inputs for heavy industrial grids and utility centers.</p>
+          <a href="products.html?cat=transformers" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+        <!-- Relays Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>Numerical Relays</h3>
+          <p>Microcontroller protection relays that monitor circuit integrity, providing real-time data feeds and fast trip cycles.</p>
+          <a href="products.html?cat=relays" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+        <!-- Contactors Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-toggle-on"></i></div>
+          <h3>Power Contactors</h3>
+          <p>Electromagnetic contactors engineered to perform rapid motor-starting operations over high mechanical load cycles.</p>
+          <a href="products.html?cat=contactors" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+        <!-- Stabilizers Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-gauge-simple-high"></i></div>
+          <h3>Voltage Stabilizers</h3>
+          <p>High capacity servo-stabilizers protecting sensitive CNC production tools from grid fluctuations and voltage sags.</p>
+          <a href="products.html?cat=voltage-stabilizers" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+        <!-- VFD Card -->
+        <div class="feature-card">
+          <div class="card-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Variable Frequency Drives</h3>
+          <p>VFD regulator cabinets providing variable motor speeds and startup torque, drastically reducing industrial power bills.</p>
+          <a href="products.html?cat=vfds" style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;">
+            View Specifications <i class="fa-solid fa-chevron-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manufacturing Excellence (Tabbed) Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Production Standards</span>
+        <h2 class="section-title">Manufacturing Excellence</h2>
+        <p class="section-desc">Take a look inside our high-tech fabrication phases, where electrical designs become durable hardware.</p>
+      </div>
+
+      <div class="tab-container">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="design">1. CAD Design & Simulation</button>
+          <button class="tab-btn" data-tab="assembly">2. Automated Assembly</button>
+          <button class="tab-btn" data-tab="testing">3. Rigorous QA & CPRI Testing</button>
+        </div>
+
+        <div class="tab-content active" id="tab-design">
+          <div class="tab-image">
+            <img src="images/factory.png" alt="CAD Switchgear Design">
+          </div>
+          <div class="tab-info">
+            <h3>Precision System Engineering</h3>
+            <p>Our research unit translates industrial electrical briefs into solid 3D CAD schematic layouts. We simulate load flows, thermal limits, and fault parameters to eliminate design flaws prior to manufacturing.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Load limit mapping</li>
+              <li><i class="fa-solid fa-check"></i> Copper busbar path optimization</li>
+              <li><i class="fa-solid fa-check"></i> 3D virtual component layout</li>
+              <li><i class="fa-solid fa-check"></i> Heat dissipation profiling</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-assembly">
+          <div class="tab-image">
+            <img src="images/factory.png" alt="Switchgear Assembly Floor">
+          </div>
+          <div class="tab-info">
+            <h3>State-of-the-Art Assembly Lines</h3>
+            <p>We leverage automated metal punch presses, CNC bending machinery, and pneumatic wiring systems to ensure sheet metal enclosures and electrical connections are compiled with sub-millimeter precision.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> CNC sheet bending machines</li>
+              <li><i class="fa-solid fa-check"></i> Dust-free wiring consoles</li>
+              <li><i class="fa-solid fa-check"></i> High tensile fasteners</li>
+              <li><i class="fa-solid fa-check"></i> Epoxy powder coating lines</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-testing">
+          <div class="tab-image">
+            <img src="images/factory.png" alt="Electrical Quality Testing Lab">
+          </div>
+          <div class="tab-info">
+            <h3>Zero-Defect Quality Control</h3>
+            <p>Before any panel leaves the factory floor, it is subjected to high voltage insulation tests, terminal contact resistance tests, and relay performance profiling. We verify complete physical and thermal compliance.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> 3kV insulation dielectric tests</li>
+              <li><i class="fa-solid fa-check"></i> Micro-ohm contact tests</li>
+              <li><i class="fa-solid fa-check"></i> Secondary injection relay test</li>
+              <li><i class="fa-solid fa-check"></i> CPRI/ERDA type approved</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="grid-2" style="align-items: center; gap: 60px;">
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+          <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 24px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+            <i class="fa-solid fa-certificate" style="color: var(--accent); font-size: 2rem; margin-bottom: 16px;"></i>
+            <h4 style="margin-bottom: 8px; font-family: 'Outfit';">ISO Certified</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">ISO 9001:2015, ISO 14001, and ISO 45001 certified manufacturing plants.</p>
+          </div>
+          <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 24px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+            <i class="fa-solid fa-gears" style="color: var(--primary); font-size: 2rem; margin-bottom: 16px;"></i>
+            <h4 style="margin-bottom: 8px; font-family: 'Outfit';">Custom Solutions</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Every panel is tailored to match site space constraints and layout specs.</p>
+          </div>
+          <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 24px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+            <i class="fa-solid fa-globe" style="color: var(--primary); font-size: 2rem; margin-bottom: 16px;"></i>
+            <h4 style="margin-bottom: 8px; font-family: 'Outfit';">Global Safety</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Tested and certified by CPRI and ERDA laboratories to meet IEC metrics.</p>
+          </div>
+          <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 24px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+            <i class="fa-solid fa-headset" style="color: var(--accent); font-size: 2rem; margin-bottom: 16px;"></i>
+            <h4 style="margin-bottom: 8px; font-family: 'Outfit';">24/7 Field Service</h4>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Expert engineers deployed within hours to inspect site anomalies or faults.</p>
+          </div>
+        </div>
+        <div>
+          <span class="section-tag">Our Strengths</span>
+          <h2 class="section-title">Built for Performance. Designed for Safety.</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 20px;">
+            We engineer power systems that operate continuously in extreme factory environments. High temperature fluctuations, heavy dust exposure, and high vibration loads are accounted for at the drawing board.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 30px;">
+            By utilizing superior insulation barriers, high-purity copper busbars, and brand-name protective components, we offer equipment that performs reliably year after year.
+          </p>
+          <a href="contact.html" class="btn btn-primary">Request Facility Tour <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Case Proofs</span>
+        <h2 class="section-title">Featured Commissioned Projects</h2>
+        <p class="section-desc">See our custom panels operating inside heavy cement mills, grid substations, and automotive plants.</p>
+      </div>
+
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <div class="project-card" onclick="location.href='projects.html'">
+          <img src="images/hero_bg.png" alt="33kV Substation Panel Installation">
+          <div class="project-card-overlay">
+            <span>Grid Substations</span>
+            <h4>33kV Main Control Panel Grid</h4>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card" onclick="location.href='projects.html'">
+          <img src="images/factory.png" alt="Cement Plant Motor Drive Cabinets">
+          <div class="project-card-overlay">
+            <span>Heavy Industrial</span>
+            <h4>Cement Mill Motor Control Center (MCC)</h4>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card" onclick="location.href='projects.html'">
+          <img src="images/hero_bg.png" alt="Automobile Manufacturing Power Grid">
+          <div class="project-card-overlay">
+            <span>Automotive Automation</span>
+            <h4>Automobile Plant Main distribution PLC panel</h4>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="projects.html" class="btn btn-secondary">View Case Study Gallery <i class="fa-solid fa-images"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials Section -->
+  <section class="section-padding product-grid-section reveal-fade-up">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Client Feedback</span>
+        <h2 class="section-title">Trusted By Leading Corporates</h2>
+        <p class="section-desc">Hear what industrial project managers and operations heads say about our durability and support.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Testimonial 1 -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+          <div style="color: var(--accent); margin-bottom: 16px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 24px;">
+            "We integrated Venus VFD cabinets and circuit breakers on our massive grinding mills. The equipment has operated continuously for 4 years without a single trip or contact wear warning. Outstanding thermal engineering!"
+          </p>
+          <h4 style="font-family: 'Outfit';">Mr. Rajesh Mehta</h4>
+          <p style="font-size: 0.8rem; color: var(--text-muted);">VP Operations, UltraTech Cement Mill</p>
+        </div>
+        <!-- Testimonial 2 -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+          <div style="color: var(--accent); margin-bottom: 16px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 24px;">
+            "The customized PLC switchgears provided by Venus aligned perfectly with our compact server layout. Their compliance with CPRI test rules made our electrical audit approvals simple and smooth."
+          </p>
+          <h4 style="font-family: 'Outfit';">Mrs. Sneha Rao</h4>
+          <p style="font-size: 0.8rem; color: var(--text-muted);">Lead Electrical Auditor, L&T Projects</p>
+        </div>
+        <!-- Testimonial 3 -->
+        <div style="background-color: var(--bg-primary); border: 1px solid var(--border-color); padding: 30px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+          <div style="color: var(--accent); margin-bottom: 16px;">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p style="font-style: italic; font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 24px;">
+            "When we faced a transient voltage spike during heavy commissioning, their emergency technicians arrived within 6 hours. Their AMC services offer real peace of mind."
+          </p>
+          <h4 style="font-family: 'Outfit';">Mr. Vikram Malhotra</h4>
+          <p style="font-size: 0.8rem; color: var(--text-muted);">Director, Tata Steel Substation Unit</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action Section -->
+  <section class="stats-section section-padding reveal-fade-up text-center">
+    <div class="container">
+      <span class="section-tag" style="color: var(--white); background: var(--accent); padding: 4px 12px; border-radius: 4px;">Get in Touch</span>
+      <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); font-family: 'Outfit'; margin-top: 15px; margin-bottom: 20px; color: var(--white);">Ready to Secure Your Industrial Power Supply?</h2>
+      <p style="color: #CBD5E1; max-width: 600px; margin: 0 auto 40px; font-size: 1.1rem;">
+        Speak with our engineering specialists today. We provide free layout estimations, electrical SLD evaluations, and product catalog details.
+      </p>
+      <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-accent">Submit Site Requirements</a>
+        <a href="products.html" class="btn btn-secondary" style="color: var(--white); border-color: rgba(255,255,255,0.3);">Download Equipment Brochure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <h3>VENUS<span>POWER</span></h3>
+        <p>India's leading manufacturers of premium power control equipment. Dedicated to safety, resilience, and industrial grid excellence since 1996.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services & AMC</a></li>
+          <li><a href="projects.html">Featured Projects</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product Range</h4>
+        <ul>
+          <li><a href="products.html">Circuit Breakers</a></li>
+          <li><a href="products.html">Power Transformers</a></li>
+          <li><a href="products.html">Numerical Relays</a></li>
+          <li><a href="products.html">Power Contactors</a></li>
+          <li><a href="products.html">Voltage Stabilizers</a></li>
+          <li><a href="products.html">Frequency Drives (VFD)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h4>Contact HQ</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Plot No. 42, Industrial Area, Sector 5, Ahmedabad, Gujarat, India - 382430</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 79 2583 9696<br>+91 98250 12345</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@venuspowercontrols.com<br>sales@venuspowercontrols.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Venus Power Controls. All Rights Reserved. Built to Control. Designed to Last.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Widgets -->
+  <a href="#" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://wa.me/919825012345" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- JavaScript Code -->
+  <script src="js/script.js"></script>
+</body>
+</html>
